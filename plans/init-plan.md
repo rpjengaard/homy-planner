@@ -21,3 +21,9 @@ It should be possible to create recurring tasks like:
 The admin users should have a dashboard where they can see all planned tasks for the week (week starts monday) and what the status is (is it done, if so by who?).
 
 If a user misses a task, admins should be notified at 18:00 every day)
+
+The data-storage should be Supabase (i can add api-key when needed). Please create the needed tables and connections to the app.
+
+Also create a signup-flow to be presented the first time a user logins in. Signup using the users Apple Account.
+
+The app should look like it was a app made by Apple.
